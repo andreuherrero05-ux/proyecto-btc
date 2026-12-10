@@ -1,0 +1,8 @@
+ccxt==4.5.82
+numpy==2.2.6
+pandas==2.3.3
+pandas-ta==0.4.71b0
+xgboost==3.4.1
+scikit-learn==1.7.2
+matplotlib==3.11.0
+joblib==1.5.2
